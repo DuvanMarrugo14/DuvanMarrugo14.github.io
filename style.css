@@ -276,7 +276,35 @@ h2::after {
   gap: 4px;
   transition: border-color 0.3s, box-shadow 0.3s;
 }
-.stat:hover { border-color: var(--neon); box-shadow: var(--glow); }
+.stat {
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.stat:hover, .stat[aria-expanded="true"] { border-color: var(--neon); box-shadow: var(--glow); text-shadow: none; }
+.stat[data-panel] span:last-child::after { content: " +"; color: var(--neon); }
+.stat[aria-expanded="true"] span:last-child::after { content: " -"; }
+.stat-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s ease;
+}
+.stat-panel ul {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 18px 22px;
+  border: 1px solid var(--neon);
+  border-radius: 10px;
+  background: var(--panel);
+  box-shadow: var(--glow);
+}
+.stat-panel li { padding: 6px 0; }
+.stat-panel li .mono { color: var(--neon); margin-right: 12px; font-size: 14px; }
+.stat-panel a { color: #fff; }
+.stat-panel a:hover { color: var(--neon); }
+.stat-panel .source { display: inline-block; margin-left: 10px; font: 13px var(--mono); color: var(--neon); }
+.stat-panel .source::after { content: " >"; }
 .count {
   font: 700 46px var(--mono);
   color: var(--neon);

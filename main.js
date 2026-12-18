@@ -287,6 +287,24 @@ function startMarquee() {
   });
 }
 
+function startStats() {
+  const buttons = document.querySelectorAll(".stat[data-panel]");
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const open = button.getAttribute("aria-expanded") === "true";
+      buttons.forEach((b) => {
+        b.setAttribute("aria-expanded", "false");
+        document.getElementById(b.dataset.panel).style.maxHeight = "0px";
+      });
+      if (!open) {
+        const panel = document.getElementById(button.dataset.panel);
+        button.setAttribute("aria-expanded", "true");
+        panel.style.maxHeight = `${panel.scrollHeight}px`;
+      }
+    });
+  });
+}
+
 startNetwork();
 startTyping();
 startMarquee();
@@ -296,3 +314,4 @@ startTimeline();
 startInterests();
 startProjects();
 startFilters();
+startStats();

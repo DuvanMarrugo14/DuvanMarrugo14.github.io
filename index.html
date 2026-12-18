@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Duván Marrugo-Tobón | AI and Robot Learning Engineer</title>
+  <title>Duván Andrés Marrugo Tobón | AI and Robot Learning Engineer</title>
   <meta name="description" content="AI and machine learning engineer in Tokyo working on robot learning, simulation, imitation learning and Vision-Language-Action policies.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -32,7 +32,7 @@
       <canvas id="network" aria-hidden="true"></canvas>
       <div class="hero-text">
         <p class="mono hello">&gt; hello, world. I'm</p>
-        <h1 class="glitch" data-text="Duván Marrugo-Tobón">Duván Marrugo-Tobón</h1>
+        <h1 class="glitch" data-text="Duván Andrés Marrugo Tobón">Duván Andrés Marrugo Tobón</h1>
         <p class="role">AI and Machine Learning Engineer <span class="dim">|</span> Tokyo, Japan</p>
         <p class="mono typed-line">
           <span class="prompt">$ working_on</span>
@@ -79,10 +79,22 @@
         </p>
       </div>
       <div class="stats">
-        <div class="stat reveal"><span class="count" data-to="2">0</span><span>Laureate thesis awards</span></div>
-        <div class="stat reveal"><span class="count" data-to="2">0</span><span>Summa cum laude degrees</span></div>
-        <div class="stat reveal"><span class="count" data-to="10">0</span><span>Publications</span></div>
-        <div class="stat reveal"><span class="count" data-to="5">0</span><span>Open-source projects</span></div>
+        <button class="stat reveal" data-panel="panel-laureate" aria-expanded="false"><span class="count" data-to="2">0</span><span>Laureate thesis awards</span></button>
+        <button class="stat reveal" data-panel="panel-summa" aria-expanded="false"><span class="count" data-to="2">0</span><span>Summa cum laude degrees</span></button>
+        <a class="stat reveal" href="#publications"><span class="count" data-to="10">0</span><span>Publications</span></a>
+        <a class="stat reveal" href="#projects"><span class="count" data-to="5">0</span><span>Open-source projects</span></a>
+      </div>
+      <div class="stat-panel" id="panel-laureate">
+        <ul>
+          <li><span class="mono">MSc, 2024</span> <a href="https://repositorio.utb.edu.co/items/bf6eacab-a67f-424b-af54-5a7547f97dbf">Simulation environment development and control for path tracking in greenhouse harvesting and crop transportation with mobile robots</a> <a class="source" href="https://www.utb.edu.co/blog/noticias/bruce-mac-master-invitado-especial-a-los-grados-utb/">UTB graduation announcement</a></li>
+          <li><span class="mono">B.Eng., 2021</span> <a href="https://utb.alma.exlibrisgroup.com/view/delivery/57UTB_INST/1217206930005731">Design, construction and implementation in simulation of a parallel spherical 3-RRR robot for therapeutic assistance in the rehabilitation of ankle injuries in infants with cerebral palsy</a></li>
+        </ul>
+      </div>
+      <div class="stat-panel" id="panel-summa">
+        <ul>
+          <li><span class="mono">B.Eng.</span> Mechatronics Engineering, Universidad Tecnológica de Bolívar</li>
+          <li><span class="mono">B.Eng.</span> Naval Engineering, Universidad Tecnológica de Bolívar</li>
+        </ul>
       </div>
     </section>
 
@@ -196,7 +208,7 @@
           </button>
           <div class="step-body">
             <p>Two degrees at Universidad Tecnológica de Bolívar. My undergraduate thesis, a spherical 3-RRR parallel robot for ankle rehabilitation in children with cerebral palsy, received the laureate award.</p>
-            <p><a href="https://github.com/DuvanMarrugo14/ankle-rehab-robot-sim">ankle-rehab-robot-sim</a> &nbsp; CIIMA 2020 &nbsp; IEEE CCAC 2021</p>
+            <p><a href="https://utb.alma.exlibrisgroup.com/view/delivery/57UTB_INST/1217206930005731">Thesis</a> &nbsp; <a href="https://github.com/DuvanMarrugo14/ankle-rehab-robot-sim">ankle-rehab-robot-sim</a> &nbsp; CIIMA 2020 &nbsp; IEEE CCAC 2021</p>
           </div>
         </li>
         <li class="step">
@@ -226,7 +238,7 @@
           </button>
           <div class="step-body">
             <p>Master's thesis on simulation and path tracking control for mobile robots in greenhouse harvesting and crop transportation.</p>
-            <p><a href="https://github.com/DuvanMarrugo14/greenhouse-robot-sim">greenhouse-robot-sim</a> &nbsp; IEEE CCAC 2023 &nbsp; WEA 2023</p>
+            <p><a href="https://repositorio.utb.edu.co/items/bf6eacab-a67f-424b-af54-5a7547f97dbf">Thesis</a> &nbsp; <a href="https://www.utb.edu.co/blog/noticias/bruce-mac-master-invitado-especial-a-los-grados-utb/">UTB announcement</a> &nbsp; <a href="https://github.com/DuvanMarrugo14/greenhouse-robot-sim">greenhouse-robot-sim</a> &nbsp; IEEE CCAC 2023 &nbsp; WEA 2023</p>
           </div>
         </li>
         <li class="step">
@@ -299,7 +311,7 @@
       <a href="https://github.com/DuvanMarrugo14">GitHub</a>
       <a href="https://orcid.org/0009-0002-9537-0209">ORCID</a>
     </p>
-    <p class="dim">Duván Marrugo-Tobón, 2026</p>
+    <p class="dim">Duván Andrés Marrugo Tobón, 2026</p>
   </footer>
 
   <script src="main.js"></script>
