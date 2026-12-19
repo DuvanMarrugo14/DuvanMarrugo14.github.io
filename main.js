@@ -89,6 +89,8 @@ function startTyping() {
     "vision-language-action policies",
     "simulation in MuJoCo and Isaac Sim",
     "VR teleoperation for robot datasets",
+    "LLM services, RAG and MCP tools",
+    "evaluating real work with local LLMs",
     "computer vision, OCR and NLP",
   ];
   let phrase = 0;

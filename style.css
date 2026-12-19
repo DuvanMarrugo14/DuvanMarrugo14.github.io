@@ -313,6 +313,13 @@ h2::after {
 }
 .stat span:last-child { color: var(--dim); font-size: 15px; }
 
+.group {
+  font: 600 15px var(--mono);
+  color: var(--mint);
+  margin: 8px 0 16px;
+  letter-spacing: 1px;
+}
+.interests + .group { margin-top: 34px; }
 .interests {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
