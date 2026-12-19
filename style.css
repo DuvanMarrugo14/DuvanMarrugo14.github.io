@@ -378,6 +378,9 @@ h2::after {
 }
 .project:hover { border-color: var(--neon); box-shadow: var(--glow); }
 .project.wide { grid-column: 1 / -1; }
+.project.feature { display: grid; grid-template-columns: 1.35fr 1fr; }
+.project.feature .shot { aspect-ratio: 67 / 40; border-bottom: none; border-right: 1px solid var(--line); }
+.project.feature .project-body { display: flex; flex-direction: column; justify-content: center; padding: 26px 28px; }
 .project.upcoming { border-style: dashed; border-color: var(--neon); }
 .status {
   display: inline-flex;
@@ -600,6 +603,8 @@ h2::after {
   .interests { grid-template-columns: repeat(2, 1fr); }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .projects { grid-template-columns: 1fr; }
+  .project.feature { grid-template-columns: 1fr; }
+  .project.feature .shot { border-right: none; border-bottom: 1px solid var(--line); }
   .arm { display: none; }
   .nav nav { gap: 14px; }
 }

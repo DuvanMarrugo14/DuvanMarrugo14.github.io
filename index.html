@@ -83,7 +83,7 @@
         <button class="stat reveal" data-panel="panel-laureate" aria-expanded="false"><span class="count" data-to="2">0</span><span>Laureate thesis awards</span></button>
         <button class="stat reveal" data-panel="panel-summa" aria-expanded="false"><span class="count" data-to="2">0</span><span>Summa cum laude degrees</span></button>
         <a class="stat reveal" href="#publications"><span class="count" data-to="10">0</span><span>Publications</span></a>
-        <a class="stat reveal" href="#projects"><span class="count" data-to="5">0</span><span>Open-source projects</span></a>
+        <a class="stat reveal" href="#projects"><span class="count" data-to="6">0</span><span>Open-source projects</span></a>
       </div>
       <div class="stat-panel" id="panel-laureate">
         <ul>
@@ -161,6 +161,17 @@
     <section id="projects" class="section">
       <h2 class="reveal"><span class="num">03.</span> Projects</h2>
       <div class="projects">
+        <article class="project wide feature reveal">
+          <a class="shot" href="https://github.com/DuvanMarrugo14/quest-mujoco-teleop">
+            <img loading="lazy" src="https://raw.githubusercontent.com/DuvanMarrugo14/quest-mujoco-teleop/main/docs/pick-place.gif" alt="Franka Panda pick and place in MuJoCo">
+          </a>
+          <div class="project-body">
+            <h3>quest-mujoco-teleop</h3>
+            <p>Teleoperate a simulated Franka Panda in MuJoCo from a Meta Quest over WebXR, with the robot drawn at real scale in VR, grip force feedback in the controller, and every demo recorded as a LeRobot dataset for imitation learning and VLA training.</p>
+            <ul class="tags"><li>Meta Quest</li><li>WebXR</li><li>MuJoCo</li><li>LeRobot</li><li>FastAPI</li><li>three.js</li></ul>
+            <a class="link" href="https://github.com/DuvanMarrugo14/quest-mujoco-teleop">Code</a>
+          </div>
+        </article>
         <article class="project reveal">
           <a class="shot" href="https://github.com/DuvanMarrugo14/greenhouse-robot-sim">
             <img loading="lazy" src="https://raw.githubusercontent.com/DuvanMarrugo14/greenhouse-robot-sim/main/docs/media/lab.gif" alt="Greenhouse robot simulation lab">
@@ -277,7 +288,7 @@
           </button>
           <div class="step-body">
             <ul>
-              <li>Physical AI: robot manipulation, simulation and VR teleoperation in Isaac Sim and MuJoCo, dataset recording and VLA policy training with LeRobot.</li>
+              <li>Physical AI: robot manipulation, simulation and VR teleoperation in Isaac Sim and MuJoCo, dataset recording and VLA policy training with LeRobot. See <a href="https://github.com/DuvanMarrugo14/quest-mujoco-teleop">quest-mujoco-teleop</a>.</li>
               <li>Mobile and medical AI: Android apps and Kotlin SDKs with on-device OCR and object detection.</li>
               <li>ML platforms: Python APIs and Qt desktop tools for dataset preparation, training and validation.</li>
               <li>Anomaly detection research for low-latency industrial deployment.</li>
