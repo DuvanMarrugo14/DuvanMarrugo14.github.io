@@ -146,8 +146,9 @@ main, .footer { position: relative; z-index: 1; }
   min-height: 100vh;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 120px 6vw 80px;
+  justify-content: center;
+  text-align: center;
+  padding: 96px 6vw 70px;
   overflow: hidden;
 }
 #network {
@@ -156,10 +157,10 @@ main, .footer { position: relative; z-index: 1; }
   width: 100%;
   height: 100%;
 }
-.hero-text { position: relative; max-width: 860px; }
+.hero-text { position: relative; max-width: 980px; }
 .hello { color: var(--mint); margin: 0 0 6px; }
 .hero h1 {
-  font-size: clamp(38px, 5.6vw, 76px);
+  font-size: clamp(36px, 4.8vw, 66px);
   line-height: 1.05;
   margin: 0;
   color: #fff;
@@ -175,8 +176,8 @@ main, .footer { position: relative; z-index: 1; }
 }
 .glitch::before { color: var(--mint); animation: glitch 6s infinite; }
 .glitch::after { color: var(--lime); animation: glitch 6s 0.15s infinite reverse; }
-.role { font-size: 22px; color: var(--text); margin: 18px 0 8px; }
-.typed-line { font-size: 20px; margin: 0 0 34px; min-height: 32px; }
+.role { font-size: 21px; color: var(--text); margin: 14px 0 6px; }
+.typed-line { font-size: 19px; margin: 0 0 26px; min-height: 30px; }
 .prompt { color: var(--neon); margin-right: 10px; }
 #typed { color: #fff; }
 .cursor {
@@ -189,7 +190,7 @@ main, .footer { position: relative; z-index: 1; }
   box-shadow: var(--glow);
   animation: blink 1s steps(1) infinite;
 }
-.hero-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.hero-links { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 .btn {
   font: 600 15px var(--mono);
   padding: 12px 22px;
@@ -203,22 +204,108 @@ main, .footer { position: relative; z-index: 1; }
 .btn:hover { transform: translateY(-2px); text-shadow: none; box-shadow: 0 0 12px var(--neon), 0 0 34px rgba(57, 255, 20, 0.5); }
 .btn.ghost { background: transparent; color: var(--neon); }
 
-.arm {
-  position: relative;
-  width: min(30vw, 300px);
-  flex-shrink: 0;
-  filter: drop-shadow(0 0 8px rgba(57, 255, 20, 0.6));
+.morph { width: min(430px, 80vw); margin: 0 auto 10px; }
+.morph-stage { width: 100%; height: auto; display: block; overflow: visible; filter: drop-shadow(0 0 6px rgba(57, 255, 20, 0.55)); }
+.morph-stage * { transform-box: view-box; }
+.scene { opacity: 0; transform-origin: 200px 160px; animation: scene 25s infinite both; }
+.s2 { animation-delay: 5s; }
+.s3 { animation-delay: 10s; }
+.s4 { animation-delay: 15s; }
+.s5 { animation-delay: 20s; }
+.part { fill: #020802; stroke: var(--neon); stroke-width: 2.5; }
+.part.glow { stroke: var(--mint); }
+.shell { fill: url(#shellGrad); stroke: var(--neon); stroke-width: 2; stroke-linejoin: round; }
+.cap { fill: #000; stroke: var(--lime); stroke-width: 2.5; }
+.cap-in { fill: var(--lime); }
+.band { stroke: var(--mint); stroke-width: 1.5; opacity: 0.8; }
+.tube-o { stroke: var(--neon); stroke-linecap: round; }
+.tube-i { stroke: #04140a; stroke-linecap: round; }
+.finger { fill: var(--text); }
+.finger-line { stroke: var(--text); stroke-width: 3; stroke-linecap: round; }
+.lens-box { fill: #000; stroke: var(--lime); stroke-width: 1.5; }
+.shadow { fill: rgba(57, 255, 20, 0.12); }
+.ground { stroke: var(--line); stroke-width: 3; }
+.cube { fill: rgba(198, 255, 0, 0.15); stroke: var(--lime); stroke-width: 2.5; }
+.lens { fill: #000; stroke: var(--neon); stroke-width: 2.5; }
+.wire { fill: none; stroke: var(--mint); stroke-width: 2; stroke-linecap: round; }
+.rec { fill: #ff3b3b; animation: blink 1s steps(1) infinite; }
+.rec-text { font: 700 12px var(--mono); fill: var(--text); letter-spacing: 1px; }
+.stream { stroke: var(--line); stroke-width: 2; stroke-dasharray: 4 6; }
+.packet { fill: var(--lime); }
+.panel { fill: rgba(57, 255, 20, 0.12); stroke: var(--mint); stroke-width: 1.5; }
+.visor { fill: rgba(57, 255, 20, 0.22); stroke: var(--mint); stroke-width: 1.5; }
+.eye { fill: var(--lime); animation: blink 3s steps(1) infinite; }
+.frame { fill: none; stroke: var(--line); stroke-width: 2; }
+.route { stroke: var(--lime); stroke-width: 2; stroke-dasharray: 8 8; opacity: 0.6; animation: dash 0.6s linear infinite; }
+.stem { fill: none; stroke: var(--mint); stroke-width: 3; }
+.leaf { fill: rgba(57, 255, 20, 0.25); stroke: var(--neon); stroke-width: 1.5; }
+.plant { animation: sway 3s ease-in-out infinite; }
+.scan-fan { fill: rgba(198, 255, 0, 0.14); stroke: rgba(198, 255, 0, 0.4); stroke-width: 1; }
+.tire { fill: #000; stroke: var(--neon); stroke-width: 3; stroke-dasharray: 5 3; }
+.hub { stroke: var(--lime); stroke-width: 2.5; }
+.gear-ring { fill: none; stroke: var(--mint); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.leg { fill: none; stroke-linecap: round; }
+.leg.o { stroke: var(--neon); stroke-width: 9; }
+.leg.i { stroke: #04140a; stroke-width: 4; }
+.leg.back.o { stroke: #1f7a1f; }
+.sole { stroke: var(--lime); stroke-width: 3; stroke-linecap: round; }
+.foot { fill: rgba(0, 255, 156, 0.15); stroke: var(--mint); stroke-width: 2.5; }
+.strap { stroke: var(--lime); stroke-width: 3; stroke-linecap: round; }
+.trace { fill: none; stroke: var(--neon); stroke-width: 2.5; stroke-dasharray: 6 8; animation: dash 0.8s linear infinite; }
+.pins { stroke: var(--mint); stroke-width: 3; stroke-linecap: round; fill: none; }
+.chip-text { font: 700 30px var(--mono); fill: var(--neon); }
+.dot { fill: var(--lime); animation: hop 1.2s ease-in-out infinite; transform-box: fill-box; }
+.d2 { animation-delay: 0.15s; }
+.d3 { animation-delay: 0.3s; }
+.gear { transform-origin: 200px 262px; animation: spin 4s linear infinite; }
+.burst { fill: none; stroke: var(--lime); stroke-width: 2; opacity: 0; transform-origin: 200px 160px; animation: burst 5s ease-out infinite; }
+.scan { stroke: var(--neon); stroke-width: 2; opacity: 0; animation: scan 5s ease-in-out infinite; }
+.morph-caption { position: relative; height: 24px; margin: 6px 0 10px; font-size: 15px; color: var(--mint); }
+.morph-caption span { position: absolute; left: 0; right: 0; opacity: 0; animation: caption 25s infinite both; }
+.morph-caption span:nth-child(2) { animation-delay: 5s; }
+.morph-caption span:nth-child(3) { animation-delay: 10s; }
+.morph-caption span:nth-child(4) { animation-delay: 15s; }
+.morph-caption span:nth-child(5) { animation-delay: 20s; }
+.morph-dots { display: flex; justify-content: center; gap: 8px; }
+.morph-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); animation: pip 25s infinite both; }
+.morph-dots i:nth-child(2) { animation-delay: 5s; }
+.morph-dots i:nth-child(3) { animation-delay: 10s; }
+.morph-dots i:nth-child(4) { animation-delay: 15s; }
+.morph-dots i:nth-child(5) { animation-delay: 20s; }
+.arm-shoulder { transform-origin: 200px 226px; animation: shoulder 5s ease-in-out infinite; }
+.arm-elbow { transform-origin: 200px 136px; animation: elbow 5s ease-in-out infinite; }
+.finger-l { animation: finger-l 5s ease-in-out infinite; }
+.finger-r { animation: finger-r 5s ease-in-out infinite; }
+
+@keyframes scene {
+  0% { opacity: 0; transform: scale(0.6) rotate(-8deg); filter: blur(6px); }
+  3% { opacity: 1; transform: none; filter: none; }
+  17% { opacity: 1; transform: none; filter: none; }
+  20%, 100% { opacity: 0; transform: scale(1.2) rotate(6deg); filter: blur(6px); }
 }
-.arm-base { fill: #020602; stroke: var(--line); stroke-width: 2; }
-.arm-base.glow { stroke: var(--neon); }
-.arm-link { stroke: var(--neon); stroke-width: 14; stroke-linecap: round; }
-.arm-link.thin { stroke: var(--mint); stroke-width: 10; }
-.arm-joint { fill: #000; stroke: var(--lime); stroke-width: 3; }
-.arm-metal { fill: #d9ffd9; }
-.arm-shoulder { transform-origin: 110px 200px; animation: shoulder 6s ease-in-out infinite; }
-.arm-elbow { transform-origin: 110px 105px; animation: elbow 6s ease-in-out infinite; }
-.finger-l { animation: finger-l 6s ease-in-out infinite; }
-.finger-r { animation: finger-r 6s ease-in-out infinite; }
+@keyframes caption {
+  0% { opacity: 0; transform: translateY(8px); }
+  3%, 17% { opacity: 1; transform: none; }
+  20%, 100% { opacity: 0; transform: translateY(-8px); }
+}
+@keyframes pip {
+  0% { background: var(--line); box-shadow: none; }
+  0.4%, 19.6% { background: var(--neon); box-shadow: var(--glow); }
+  20%, 100% { background: var(--line); box-shadow: none; }
+}
+@keyframes burst {
+  0% { opacity: 0.9; transform: scale(0.3); }
+  25%, 100% { opacity: 0; transform: scale(3.4); }
+}
+@keyframes scan {
+  0% { opacity: 0.8; transform: translateY(20px); }
+  12% { opacity: 0.8; transform: translateY(290px); }
+  13%, 100% { opacity: 0; transform: translateY(290px); }
+}
+@keyframes dash { to { stroke-dashoffset: -20; } }
+@keyframes sway { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes hop { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-7px); } }
 
 .scroll-hint {
   position: absolute;
@@ -588,10 +675,6 @@ h2::after {
 @keyframes blink { 50% { opacity: 0; } }
 @keyframes slide { to { transform: translateX(-50%); } }
 @keyframes drip { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
-@keyframes shoulder { 0%, 100% { transform: rotate(-28deg); } 40%, 60% { transform: rotate(22deg); } }
-@keyframes elbow { 0%, 100% { transform: rotate(55deg); } 40%, 60% { transform: rotate(95deg); } }
-@keyframes finger-l { 0%, 100% { transform: translateX(0); } 40%, 60% { transform: translateX(6px); } }
-@keyframes finger-r { 0%, 100% { transform: translateX(0); } 40%, 60% { transform: translateX(-6px); } }
 @keyframes glitch {
   0%, 92%, 100% { opacity: 0; transform: none; clip-path: inset(0 0 0 0); }
   93% { opacity: 0.8; transform: translate(-3px, 1px); clip-path: inset(10% 0 60% 0); }
@@ -605,7 +688,8 @@ h2::after {
   .projects { grid-template-columns: 1fr; }
   .project.feature { grid-template-columns: 1fr; }
   .project.feature .shot { border-right: none; border-bottom: 1px solid var(--line); }
-  .arm { display: none; }
+  .morph { width: min(86vw, 340px); }
+  .scroll-hint { display: none; }
   .nav nav { gap: 14px; }
 }
 @media (max-width: 640px) {
