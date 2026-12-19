@@ -704,3 +704,7 @@ h2::after {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal, .step-head { opacity: 1; transform: none; }
 }
+
+@media (max-height: 820px) {
+  .scroll-hint { display: none; }
+}
